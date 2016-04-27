@@ -1,1 +1,2 @@
-- [RxNorm](RxNorm.md)
+- [RxNorm](https://github.com/chb/py-umls/wiki/RxNorm)
+- [SNOMED](https://github.com/chb/py-umls/wiki/SNOMED)
